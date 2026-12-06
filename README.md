@@ -17,7 +17,6 @@ I build small, practical tools at the intersection of **markets, data and AI**, 
 | [earnings-call-summarizer](https://github.com/AIdotcom/earnings-call-summarizer) | Turns a raw earnings-call transcript into structured JSON: guidance, risks, management tone. | [▶ live](https://huggingface.co/spaces/BetaZeta/earnings-call-summarizer) |
 | [portfolio-risk-dashboard](https://github.com/AIdotcom/portfolio-risk-dashboard) | Streamlit dashboard: volatility, VaR/CVaR, drawdowns and correlations for any portfolio, plus an AI risk commentary. | [▶ live](https://huggingface.co/spaces/BetaZeta/portfolio-risk-dashboard) |
 | [macro-alerts-bot](https://github.com/AIdotcom/macro-alerts-bot) | Telegram/Discord bot: morning macro preview, reminders before CPI/NFP/central banks, and instant surprise analysis by Grok. | — |
-| [quant-shelf-backtest](https://github.com/AIdotcom/quant-shelf-backtest) | 720 strategy variants from 22 quant books, stress-tested against SPY with walk-forward, CPCV and multiple-testing corrections. Honest result: no robust edge. | [▶ report](https://aidotcom.github.io/quant-shelf-backtest/) |
 
 #### 🎨 Creative coding
 
