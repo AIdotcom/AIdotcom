@@ -2,7 +2,14 @@
 
 I build small, practical tools at the intersection of **markets, data and AI**, mostly in Python and mostly powered by **Grok**. On the side I make interactive toys: simulations, procedural worlds and music you can play in the browser.
 
-#### 🔧 Projects
+#### 🤖 Agents & tooling
+
+| Project | What it does | Demo |
+|---|---|---|
+| [grok-tool-loop](https://github.com/AIdotcom/grok-tool-loop) | A small, dependency-free tool-calling agent for the Grok API. Schemas come from type hints, tools are sandboxed, and it has retries, loop guards, token budgets and HTML traces. | [▶ traces](https://huggingface.co/spaces/BetaZeta/grok-tool-loop) |
+| [agent-evals](https://github.com/AIdotcom/agent-evals) | Deterministic evals for tool-using agents: right answer, right tools, steps, tokens and consistency (pass@k). Covers recovery, sandbox and prompt-injection tasks, with an HTML report and a CI gate. | [▶ report](https://huggingface.co/spaces/BetaZeta/agent-evals) |
+
+#### 🔧 Markets & data
 
 | Project | What it does | Demo |
 |---|---|---|
@@ -22,11 +29,11 @@ I build small, practical tools at the intersection of **markets, data and AI**, 
 
 #### 🧰 Stack
 
-`Python` · `pandas` · `numpy` · `Streamlit` · `xAI Grok API` · `pytest` · `JavaScript` · `Canvas` · `Web Audio`
+`Python` · `LLM tool calling` · `evals` · `pandas` · `numpy` · `Streamlit` · `xAI Grok API` · `pytest` · `JavaScript` · `Canvas` · `Web Audio`
 
 #### 📈 Interests
 
-Quant research · risk management · LLM agents for finance · emergent systems & generative art
+LLM agents & evals · quant research · risk management · emergent systems & generative art
 
 ---
 
